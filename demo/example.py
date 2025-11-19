@@ -52,15 +52,17 @@ class ProgressStep(WizardStep):
         info_sizer = wx.BoxSizer(wx.HORIZONTAL)
         
         self.percent_label = wx.StaticText(content_panel, label="0%")
-        info_sizer.Add(self.percent_label, 0, wx.ALL, 5)
+        info_sizer.Add(self.percent_label, 0, wx.LEFT | wx.TOP | wx.BOTTOM, 5)
+        info_sizer.AddSpacer(15)  # Add spacing between labels
         
         self.eta_label = wx.StaticText(content_panel, label="Remaining: --:--")
         self.eta_label.SetForegroundColour(wx.Colour(128, 128, 128))
-        info_sizer.Add(self.eta_label, 0, wx.ALL, 5)
+        info_sizer.Add(self.eta_label, 0, wx.LEFT | wx.TOP | wx.BOTTOM, 5)
+        info_sizer.AddSpacer(15)  # Add spacing between labels
         
         self.elapsed_label = wx.StaticText(content_panel, label="Elapsed: 0:00")
         self.elapsed_label.SetForegroundColour(wx.Colour(128, 128, 128))
-        info_sizer.Add(self.elapsed_label, 0, wx.ALL, 5)
+        info_sizer.Add(self.elapsed_label, 0, wx.LEFT | wx.TOP | wx.BOTTOM | wx.RIGHT, 5)
         
         self.content_panel_sizer.Add(info_sizer, 0, wx.ALL, 10)
         
